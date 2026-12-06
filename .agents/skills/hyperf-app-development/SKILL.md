@@ -16,7 +16,7 @@ Use this skill as the entry point for application work in this repository. It ca
 
 ## Shared Rules
 
-- **Docs first.** Run `.agents/skills/hyperf-app-development/scripts/docs-path.sh`, read the matching guide, and inspect `vendor/hyperf/<component>/src` when the guide is ambiguous. Chinese docs (`docs/zh-cn`) are primary; set `HYPERF_DOCS_LANG=en` to use English guides. Never guess Hyperf APIs from Laravel or PHP-FPM habits.
+- **Docs first.** Check the installed `hyperf/framework` version (in `composer.json` or via `composer show hyperf/framework`), then read the matching guide: Chinese docs are primary at `https://hyperf.wiki/<major.minor>/#/zh-cn` (use `#/en` for English), or a local `hyperf-src/docs/zh-cn` checkout when available. Inspect `vendor/hyperf/<component>/src` when the guide is ambiguous. Never guess Hyperf APIs from Laravel or PHP-FPM habits.
 - **No request state on singletons.** Controllers, services, and most framework objects are shared by coroutines. Keep request data in local variables or `Hyperf\Context\Context`.
 - **No blocking calls in coroutines.** Use coroutine-safe clients, `Hyperf\Coroutine\Coroutine::sleep()`, and explicit timeouts. Move truly blocking extensions to a Task worker.
 - **Container-managed dependencies.** Prefer constructor injection; use `#[Inject]` only for properties that cannot be constructor-injected.

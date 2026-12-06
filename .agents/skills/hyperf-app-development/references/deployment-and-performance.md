@@ -1,6 +1,6 @@
 # Deployment & Performance
 
-Consult the installed docs (locate with `.agents/skills/hyperf-app-development/scripts/docs-path.sh`): `quick-start/overview.md`, `config.md`, `coroutine-server.md`, `memory.md`, `pool.md`, `logger.md`, `exception-handler.md`.
+Consult the installed version's docs (see the main skill's docs policy): `quick-start/overview.md`, `config.md`, `coroutine-server.md`, `memory.md`, `pool.md`, `logger.md`, `exception-handler.md`.
 
 Hyperf runs as a long-lived CLI process. PHP-FPM tuning advice does not apply: there is no per-request bootstrap, but worker memory, connection pools, and leaks now matter.
 

@@ -1,6 +1,6 @@
 # Configuration, Lifecycle & AOP
 
-Consult the installed docs (locate with `.agents/skills/hyperf-app-development/scripts/docs-path.sh`): `config.md`, `lifecycle.md`, `aop.md`, `di.md`.
+Consult the installed version's docs (see the main skill's docs policy): `config.md`, `lifecycle.md`, `aop.md`, `di.md`.
 
 ## Container Semantics
 

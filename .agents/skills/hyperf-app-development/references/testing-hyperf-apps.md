@@ -1,6 +1,6 @@
 # Testing Hyperf Applications
 
-Consult the installed docs (locate with `.agents/skills/hyperf-app-development/scripts/docs-path.sh`): `testing.md`, `coroutine.md`, `db/quick-start.md`.
+Consult the installed version's docs (see the main skill's docs policy): `testing.md`, `coroutine.md`, `db/quick-start.md`.
 
 Hyperf tests run through `co-phpunit` because the framework needs coroutine context. The skeleton already wires this up:
 

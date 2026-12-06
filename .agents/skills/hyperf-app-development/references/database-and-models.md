@@ -1,6 +1,6 @@
 # Database, Models & Migrations
 
-Consult the installed docs (locate with `.agents/skills/hyperf-app-development/scripts/docs-path.sh`): `db/quick-start.md`, `db/querybuilder.md`, `db/model.md`, `db/migration.md`, `db/paginator.md`, `db/gen.md`, `db/relationship.md`.
+Consult the installed version's docs (see the main skill's docs policy): `db/quick-start.md`, `db/querybuilder.md`, `db/model.md`, `db/migration.md`, `db/paginator.md`, `db/gen.md`, `db/relationship.md`.
 
 ## Configuration & Pools
 

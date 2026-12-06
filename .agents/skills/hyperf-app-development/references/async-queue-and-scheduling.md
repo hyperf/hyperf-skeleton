@@ -1,6 +1,6 @@
 # Async Queue, Scheduling & Events
 
-Consult the installed docs (locate with `.agents/skills/hyperf-app-development/scripts/docs-path.sh`): `async-queue.md`, `crontab.md`, `task.md`, `event.md`, `process.md`.
+Consult the installed version's docs (see the main skill's docs policy): `async-queue.md`, `crontab.md`, `task.md`, `event.md`, `process.md`.
 
 None of the queue, crontab, or task components are installed in the base skeleton. Add only the components the application needs.
 

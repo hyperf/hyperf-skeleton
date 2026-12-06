@@ -2,7 +2,7 @@
 
 Adapted from the `hyperf-container` skill in [hyperf/skills](https://github.com/hyperf/skills/blob/main/hyperf-container/SKILL.md) (MIT), updated for Hyperf 3.2 and this skeleton.
 
-Consult the installed docs (locate with `.agents/skills/hyperf-app-development/scripts/docs-path.sh`): `di.md`, `annotation.md`, `aop.md`, `lifecycle.md`.
+Consult the installed version's docs (see the main skill's docs policy): `di.md`, `annotation.md`, `aop.md`, `lifecycle.md`.
 
 ## Core Model
 

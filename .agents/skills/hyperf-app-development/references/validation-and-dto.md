@@ -1,6 +1,6 @@
 # Validation & DTOs
 
-Consult the installed docs (locate with `.agents/skills/hyperf-app-development/scripts/docs-path.sh`): `validation.md`, `request.md`, `response.md`, `di.md`.
+Consult the installed version's docs (see the main skill's docs policy): `validation.md`, `request.md`, `response.md`, `di.md`.
 
 Hyperf's validation component is optional and is not installed in the base skeleton. Add it deliberately:
 

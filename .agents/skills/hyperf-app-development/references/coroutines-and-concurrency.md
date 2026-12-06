@@ -1,6 +1,6 @@
 # Coroutines & Concurrency
 
-Consult the installed docs (locate with `.agents/skills/hyperf-app-development/scripts/docs-path.sh`): `coroutine.md`, `coroutine-server.md`, `task.md`, `di.md`.
+Consult the installed version's docs (see the main skill's docs policy): `coroutine.md`, `coroutine-server.md`, `task.md`, `di.md`.
 
 ## The Core Model
 

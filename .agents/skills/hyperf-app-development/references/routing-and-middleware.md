@@ -1,6 +1,6 @@
 # Routing, Middleware & Exception Handling
 
-Consult the installed docs (locate with `.agents/skills/hyperf-app-development/scripts/docs-path.sh`): `router.md`, `middleware/middleware.md`, `exception-handler.md`, `request.md`, `response.md`.
+Consult the installed version's docs (see the main skill's docs policy): `router.md`, `middleware/middleware.md`, `exception-handler.md`, `request.md`, `response.md`.
 
 ## Routes
 

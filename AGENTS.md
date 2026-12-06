@@ -35,7 +35,7 @@ For any application task, load `.agents/skills/hyperf-app-development/SKILL.md` 
 
 ## Non-Negotiable Rules
 
-1. **Use the installed version's docs and source.** Locate docs with `.agents/skills/hyperf-app-development/scripts/docs-path.sh` and inspect `vendor/hyperf/<component>/src`. The Chinese docs (`docs/zh-cn`) are the primary reference; set `HYPERF_DOCS_LANG=en` for English guides. Never guess from Laravel or another PHP framework.
+1. **Use the installed version's docs and source.** Check the `hyperf/framework` version in `composer.json` (or `composer show hyperf/framework`), then read the matching docs: Chinese is primary at `https://hyperf.wiki/<major.minor>/#/zh-cn` (English at `#/en`), or a local `hyperf-src/docs/zh-cn` checkout when available. Inspect `vendor/hyperf/<component>/src` when the docs are ambiguous. Never guess from Laravel or another PHP framework.
 2. **Match existing code.** Read sibling controllers, services, tests, and config files first; add new patterns only when they clearly fit.
 3. **Never store request state on singletons.** Keep request data in local variables or `Hyperf\Context\Context`.
 4. **Never block a coroutine.** Use coroutine-safe clients, `Hyperf\Coroutine\Coroutine::sleep()`, and explicit timeouts. Move truly blocking extensions to a Task worker.

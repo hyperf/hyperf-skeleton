@@ -1,6 +1,6 @@
 # Cache & Redis
 
-Consult the installed docs (locate with `.agents/skills/hyperf-app-development/scripts/docs-path.sh`): `cache.md`, `redis.md`, `di.md`, `coroutine.md`.
+Consult the installed version's docs (see the main skill's docs policy): `cache.md`, `redis.md`, `di.md`, `coroutine.md`.
 
 ## Cache
 
