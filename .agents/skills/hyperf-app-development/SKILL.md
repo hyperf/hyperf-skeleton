@@ -1,17 +1,17 @@
 ---
 name: hyperf-app-development
-description: Main entry point for any Hyperf application task. Load this first for shared rules, core controller and service patterns, and a routing table that loads specialized skills only when the task needs them.
+description: Main entry point for any Hyperf application task. Load this first for shared rules, core controller and service patterns, and a routing table that points to reference playbooks read only when needed.
 ---
 
 # Hyperf Application Development
 
-Use this skill as the entry point for application work in this repository. It carries the rules and patterns needed for most changes. Load a specialized skill only when the routing table below says the task needs one.
+Use this skill as the entry point for application work in this repository. It carries the rules and patterns needed for most changes. Read a reference file only when the routing table below says the task needs one.
 
 ## How to Use This Skill
 
 1. Identify the task type.
 2. Apply the shared rules and core patterns in this skill.
-3. If the task touches a specialized area, load only the matching skill; one is usually enough.
+3. If the task touches a specialized area, read only the matching reference file; one is usually enough.
 4. For a small, local change, the nearest sibling code plus this skill is sufficient. Do not preload every skill.
 
 ## Shared Rules
@@ -26,19 +26,21 @@ Use this skill as the entry point for application work in this repository. It ca
 
 ## Routing Table
 
-| If the task is... | Load |
+| If the task is... | Read |
 | --- | --- |
-| Add or change routes, controller annotations, middleware, exception handlers | `routing-and-middleware` |
-| Wire services, add config or env, debug the container | `dependency-injection-and-config` |
-| Query or write the database, add models or migrations, tune pools | `database-and-models` |
-| Accept user input, add FormRequest classes, define DTOs | `validation-and-dto` |
-| Handle shared state, blocking calls, parallel work, or coroutine bugs | `coroutines-and-concurrency` |
-| Add queue jobs, consumers, crontab, Task workers, or events | `async-queue-and-scheduling` |
-| Add cache, Redis-backed features, or locks | `cache-and-redis` |
-| Add or fix tests | `testing-hyperf-apps` |
-| Deploy, tune workers, or diagnose memory and throughput | `deployment-and-performance` |
+| Add or change routes, controller annotations, middleware, exception handlers | `references/routing-and-middleware.md` |
+| Wire services, add config or env, debug the container | `references/dependency-injection-and-config.md` |
+| Query or write the database, add models or migrations, tune pools | `references/database-and-models.md` |
+| Accept user input, add FormRequest classes, define DTOs | `references/validation-and-dto.md` |
+| Handle shared state, blocking calls, parallel work, or coroutine bugs | `references/coroutines-and-concurrency.md` |
+| Add queue jobs, consumers, crontab, Task workers, or events | `references/async-queue-and-scheduling.md` |
+| Add cache, Redis-backed features, or locks | `references/cache-and-redis.md` |
+| Add or fix tests | `references/testing-hyperf-apps.md` |
+| Deploy, tune workers, or diagnose memory and throughput | `references/deployment-and-performance.md` |
 
 If no row matches, stay with this skill and read the relevant documentation page.
+
+The referenced playbooks live in `references/`; they are not separate skills and are never loaded automatically.
 
 ## Project Map
 
@@ -128,7 +130,7 @@ class PostController
 
 ## Loading Discipline
 
-- Load at most one specialized skill for a focused task; two only when the task genuinely crosses areas (for example, a new endpoint plus a queued job).
-- Do not load `deployment-and-performance` for ordinary feature work.
+- Read at most one reference file for a focused task; two only when the task genuinely crosses areas (for example, a new endpoint plus a queued job).
+- Do not read `references/deployment-and-performance.md` for ordinary feature work.
 - Read the specific documentation page you need; do not paste or preload whole guides.
-- If a specialized skill conflicts with this one, this skill's shared rules win.
+- If a reference file conflicts with this one, this skill's shared rules win.

@@ -1,8 +1,3 @@
----
-name: database-and-models
-description: Works with Hyperf's Db connection, query builder, models, migrations, pagination, transactions, and connection pools. Use when reading or writing MySQL, adding models or migrations, or diagnosing pool issues.
----
-
 # Database, Models & Migrations
 
 Consult the installed docs (locate with `.agents/skills/hyperf-app-development/scripts/docs-path.sh`): `db/quick-start.md`, `db/querybuilder.md`, `db/model.md`, `db/migration.md`, `db/paginator.md`, `db/gen.md`, `db/relationship.md`.

@@ -1,8 +1,3 @@
----
-name: cache-and-redis
-description: Uses Hyperf's PSR-16 cache, cache annotations, Redis clients, pools, and distributed locks. Use when caching query results, adding Redis-backed features, or invalidating data safely.
----
-
 # Cache & Redis
 
 Consult the installed docs (locate with `.agents/skills/hyperf-app-development/scripts/docs-path.sh`): `cache.md`, `redis.md`, `di.md`, `coroutine.md`.

@@ -1,8 +1,3 @@
----
-name: dependency-injection-and-config
-description: Uses Hyperf's DI container, annotations, configuration files, environment variables, and lifecycle correctly. Use when wiring services, injecting dependencies, adding config, or debugging container issues.
----
-
 # Dependency Injection & Configuration
 
 Consult the installed docs (locate with `.agents/skills/hyperf-app-development/scripts/docs-path.sh`): `di.md`, `annotation.md`, `config.md`, `lifecycle.md`, `aop.md`.

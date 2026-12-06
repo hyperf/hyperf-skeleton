@@ -1,8 +1,3 @@
----
-name: deployment-and-performance
-description: Prepares Hyperf services for production with correct worker, OPcache, pool, memory, tracing, logging, and deployment settings. Use when tuning performance, deploying, or diagnosing memory and throughput issues.
----
-
 # Deployment & Performance
 
 Consult the installed docs (locate with `.agents/skills/hyperf-app-development/scripts/docs-path.sh`): `quick-start/overview.md`, `config.md`, `coroutine-server.md`, `memory.md`, `pool.md`, `logger.md`, `exception-handler.md`.

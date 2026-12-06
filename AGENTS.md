@@ -4,7 +4,7 @@ This repository is a Hyperf 3.2 application skeleton for PHP 8.2+. Hyperf is a P
 
 ## Start Here
 
-For any application task, load `.agents/skills/hyperf-app-development/SKILL.md` first. It contains the shared rules, core controller/service patterns, and a routing table for specialized skills. Load only the specialized skills the task needs; do not preload the entire skill set.
+For any application task, load `.agents/skills/hyperf-app-development/SKILL.md` first. It contains the shared rules, core controller/service patterns, and a routing table for reference playbooks. Read only the reference file the task needs; do not preload the whole directory.
 
 ## Project Layout
 
@@ -46,9 +46,9 @@ For any application task, load `.agents/skills/hyperf-app-development/SKILL.md` 
 
 ## Optional Components
 
-The skeleton installs a minimal set. `hyperf/validation`, `hyperf/redis`, `hyperf/async-queue`, `hyperf/crontab`, `hyperf/task`, and `hyperf/lock` are optional; install and configure them as the relevant skill describes.
+The skeleton installs a minimal set. `hyperf/validation`, `hyperf/redis`, `hyperf/async-queue`, `hyperf/crontab`, `hyperf/task`, and `hyperf/lock` are optional; install and configure them as the relevant reference describes.
 
 ## Skills
 
-- Main entry: `hyperf-app-development`.
-- Specialized, load on demand: `routing-and-middleware`, `dependency-injection-and-config`, `database-and-models`, `validation-and-dto`, `coroutines-and-concurrency`, `async-queue-and-scheduling`, `cache-and-redis`, `testing-hyperf-apps`, `deployment-and-performance`.
+- Main entry: `.agents/skills/hyperf-app-development/SKILL.md` — shared rules, core patterns, and the routing table.
+- Specialized playbooks live in `.agents/skills/hyperf-app-development/references/` and are read on demand. They are not registered as separate skills and are never loaded automatically.

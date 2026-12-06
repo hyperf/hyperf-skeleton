@@ -1,8 +1,3 @@
----
-name: testing-hyperf-apps
-description: Writes Hyperf feature and unit tests with co-phpunit, the testing client, HTTP assertions, database assertions, and mocks. Use when adding tests or verifying behavior changes.
----
-
 # Testing Hyperf Applications
 
 Consult the installed docs (locate with `.agents/skills/hyperf-app-development/scripts/docs-path.sh`): `testing.md`, `coroutine.md`, `db/quick-start.md`.

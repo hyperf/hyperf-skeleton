@@ -1,8 +1,3 @@
----
-name: validation-and-dto
-description: Adds request validation with Hyperf Validation and structures request/response DTOs. Use when accepting user input, adding FormRequest classes, defining validation rules, or standardizing API errors.
----
-
 # Validation & DTOs
 
 Consult the installed docs (locate with `.agents/skills/hyperf-app-development/scripts/docs-path.sh`): `validation.md`, `request.md`, `response.md`, `di.md`.

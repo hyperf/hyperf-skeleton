@@ -1,8 +1,3 @@
----
-name: async-queue-and-scheduling
-description: Adds Hyperf async queue jobs, consumers, crontab tasks, Task workers, and event listeners. Use when work should run outside the request, on a schedule, or in a separate process.
----
-
 # Async Queue, Scheduling & Events
 
 Consult the installed docs (locate with `.agents/skills/hyperf-app-development/scripts/docs-path.sh`): `async-queue.md`, `crontab.md`, `task.md`, `event.md`, `process.md`.
