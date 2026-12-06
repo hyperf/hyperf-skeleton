@@ -1,28 +1,12 @@
-# Dependency Injection & Configuration
+# Configuration, Lifecycle & AOP
 
-Consult the installed docs (locate with `.agents/skills/hyperf-app-development/scripts/docs-path.sh`): `di.md`, `annotation.md`, `config.md`, `lifecycle.md`, `aop.md`.
+Consult the installed docs (locate with `.agents/skills/hyperf-app-development/scripts/docs-path.sh`): `config.md`, `lifecycle.md`, `aop.md`, `di.md`.
 
 ## Container Semantics
 
-- Hyperf builds long-lived singleton objects per worker. A controller, service, or middleware is shared by every coroutine in that worker.
-- Never store request-scoped data (user, request, response, tenant, trace ID) on singleton properties. Use local variables or `Hyperf\Context\Context`.
-- Constructor injection is the default:
+Container mechanics, injection patterns, service registration, factories, and circular dependencies live in `hyperf-container.md`. Read that reference for DI work.
 
-```php
-class OrderService
-{
-    public function __construct(private PaymentClient $payments)
-    {
-    }
-}
-```
-
-- Property injection with `#[Inject]` (`Hyperf\Di\Annotation\Inject`) is for properties that cannot be constructor-injected, such as framework base classes:
-  - `#[Inject(required: false)]` injects `null` instead of throwing when the dependency is missing.
-  - `#[Inject(lazy: true)]` injects a lazy proxy when construction is expensive.
-- Bind interfaces to implementations in `config/autoload/dependencies.php`.
-- Use `Hyperf\Context\ApplicationContext::getContainer()` only for dynamic resolution. Prefer injection.
-- Do not instantiate services with `new` in request code; it bypasses DI, AOP, and test doubles.
+The essential rule still applies everywhere: Hyperf builds long-lived singleton objects per worker, so never store request-scoped data (user, request, response, tenant, trace ID) on their properties. Use local variables or `Hyperf\Context\Context`.
 
 ## Configuration
 

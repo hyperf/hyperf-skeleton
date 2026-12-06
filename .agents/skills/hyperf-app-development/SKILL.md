@@ -29,7 +29,8 @@ Use this skill as the entry point for application work in this repository. It ca
 | If the task is... | Read |
 | --- | --- |
 | Add or change routes, controller annotations, middleware, exception handlers | `references/routing-and-middleware.md` |
-| Wire services, add config or env, debug the container | `references/dependency-injection-and-config.md` |
+| Use the DI container, register services or bindings, resolve circular dependencies | `references/hyperf-container.md` |
+| Add config or env values, understand lifecycle or AOP | `references/dependency-injection-and-config.md` |
 | Query or write the database, add models or migrations, tune pools | `references/database-and-models.md` |
 | Accept user input, add FormRequest classes, define DTOs | `references/validation-and-dto.md` |
 | Handle shared state, blocking calls, parallel work, or coroutine bugs | `references/coroutines-and-concurrency.md` |
