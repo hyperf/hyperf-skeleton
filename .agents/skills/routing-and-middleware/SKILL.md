@@ -5,7 +5,7 @@ description: Defines Hyperf HTTP routes, controller annotations, route groups, m
 
 # Routing, Middleware & Exception Handling
 
-Consult the installed docs (locate with `.agents/skills/writing-hyperf-apps/scripts/docs-path.sh`): `router.md`, `middleware/middleware.md`, `exception-handler.md`, `request.md`, `response.md`.
+Consult the installed docs (locate with `.agents/skills/hyperf-app-development/scripts/docs-path.sh`): `router.md`, `middleware/middleware.md`, `exception-handler.md`, `request.md`, `response.md`.
 
 ## Routes
 

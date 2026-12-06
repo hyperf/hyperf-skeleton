@@ -5,7 +5,7 @@ description: Adds request validation with Hyperf Validation and structures reque
 
 # Validation & DTOs
 
-Consult the installed docs (locate with `.agents/skills/writing-hyperf-apps/scripts/docs-path.sh`): `validation.md`, `request.md`, `response.md`, `di.md`.
+Consult the installed docs (locate with `.agents/skills/hyperf-app-development/scripts/docs-path.sh`): `validation.md`, `request.md`, `response.md`, `di.md`.
 
 Hyperf's validation component is optional and is not installed in the base skeleton. Add it deliberately:
 

@@ -5,7 +5,7 @@ description: Uses Hyperf's DI container, annotations, configuration files, envir
 
 # Dependency Injection & Configuration
 
-Consult the installed docs (locate with `.agents/skills/writing-hyperf-apps/scripts/docs-path.sh`): `di.md`, `annotation.md`, `config.md`, `lifecycle.md`, `aop.md`.
+Consult the installed docs (locate with `.agents/skills/hyperf-app-development/scripts/docs-path.sh`): `di.md`, `annotation.md`, `config.md`, `lifecycle.md`, `aop.md`.
 
 ## Container Semantics
 

@@ -5,7 +5,7 @@ description: Adds Hyperf async queue jobs, consumers, crontab tasks, Task worker
 
 # Async Queue, Scheduling & Events
 
-Consult the installed docs (locate with `.agents/skills/writing-hyperf-apps/scripts/docs-path.sh`): `async-queue.md`, `crontab.md`, `task.md`, `event.md`, `process.md`.
+Consult the installed docs (locate with `.agents/skills/hyperf-app-development/scripts/docs-path.sh`): `async-queue.md`, `crontab.md`, `task.md`, `event.md`, `process.md`.
 
 None of the queue, crontab, or task components are installed in the base skeleton. Add only the components the application needs.
 

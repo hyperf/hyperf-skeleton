@@ -5,7 +5,7 @@ description: Uses Hyperf's PSR-16 cache, cache annotations, Redis clients, pools
 
 # Cache & Redis
 
-Consult the installed docs (locate with `.agents/skills/writing-hyperf-apps/scripts/docs-path.sh`): `cache.md`, `redis.md`, `di.md`, `coroutine.md`.
+Consult the installed docs (locate with `.agents/skills/hyperf-app-development/scripts/docs-path.sh`): `cache.md`, `redis.md`, `di.md`, `coroutine.md`.
 
 ## Cache
 

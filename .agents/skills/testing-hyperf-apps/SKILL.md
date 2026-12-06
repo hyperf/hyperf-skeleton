@@ -5,7 +5,7 @@ description: Writes Hyperf feature and unit tests with co-phpunit, the testing c
 
 # Testing Hyperf Applications
 
-Consult the installed docs (locate with `.agents/skills/writing-hyperf-apps/scripts/docs-path.sh`): `testing.md`, `coroutine.md`, `db/quick-start.md`.
+Consult the installed docs (locate with `.agents/skills/hyperf-app-development/scripts/docs-path.sh`): `testing.md`, `coroutine.md`, `db/quick-start.md`.
 
 Hyperf tests run through `co-phpunit` because the framework needs coroutine context. The skeleton already wires this up:
 

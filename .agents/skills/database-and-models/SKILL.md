@@ -5,7 +5,7 @@ description: Works with Hyperf's Db connection, query builder, models, migration
 
 # Database, Models & Migrations
 
-Consult the installed docs (locate with `.agents/skills/writing-hyperf-apps/scripts/docs-path.sh`): `db/quick-start.md`, `db/querybuilder.md`, `db/model.md`, `db/migration.md`, `db/paginator.md`, `db/gen.md`, `db/relationship.md`.
+Consult the installed docs (locate with `.agents/skills/hyperf-app-development/scripts/docs-path.sh`): `db/quick-start.md`, `db/querybuilder.md`, `db/model.md`, `db/migration.md`, `db/paginator.md`, `db/gen.md`, `db/relationship.md`.
 
 ## Configuration & Pools
 

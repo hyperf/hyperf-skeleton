@@ -5,7 +5,7 @@ description: Writes coroutine-safe Hyperf code using Context, Parallel, WaitGrou
 
 # Coroutines & Concurrency
 
-Consult the installed docs (locate with `.agents/skills/writing-hyperf-apps/scripts/docs-path.sh`): `coroutine.md`, `coroutine-server.md`, `task.md`, `di.md`.
+Consult the installed docs (locate with `.agents/skills/hyperf-app-development/scripts/docs-path.sh`): `coroutine.md`, `coroutine-server.md`, `task.md`, `di.md`.
 
 ## The Core Model
 
